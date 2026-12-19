@@ -62,33 +62,8 @@ cp-journey/
 └── notes/                   # Mistakes & learnings
 ```
 
-## 🔗 My Profiles
 
-- **LeetCode:** [add your link](https://leetcode.com/)
-- **Codeforces:** [add your link](https://codeforces.com/)
-- **GitHub:** [add your link](https://github.com/)
 
-## 📝 Conventions
 
-Every solution starts with a short header comment:
-
-```cpp
-// Problem: Two Sum (LeetCode 1)
-// Link: https://leetcode.com/problems/two-sum/
-// Topic: Hash Map | Difficulty: Easy
-// Time: O(n) | Space: O(n)
-// Idea: Store value -> index; check if target - x was already seen.
-// Date: 2026-12-22
-```
-
-If I needed the editorial or a hint, I note it in the file (`// Solved with editorial help`). Honest practice beats a fake streak.
-
-## 📈 Journey Log
-
-| Date | What I did |
-|---|---|
-| 17 Dec 2026 | Day 1: Course video 1 - first program |
-
----
 
 ⭐ *Consistency beats intensity. See you at Pupil!*
