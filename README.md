@@ -62,6 +62,7 @@ cp-journey/
 └── notes/                   # Mistakes & learnings
 ```
 
+<<<<<<< HEAD
 ## 🔗 My Profiles
 
 - **LeetCode:** [add your link](https://leetcode.com/)
@@ -90,5 +91,10 @@ If I needed the editorial or a hint, I note it in the file (`// Solved with edit
 | 17 Dec 2026 | Day 1: Course video 1 - first program |
 
 ---
+=======
+
+
+
+>>>>>>> d60fa94dde378c9d55e52287d2adcc7afa1843d1
 
 ⭐ *Consistency beats intensity. See you at Pupil!*
