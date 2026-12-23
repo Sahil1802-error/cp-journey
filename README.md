@@ -23,14 +23,14 @@ Reach **Codeforces Pupil (1200+)** by **30 June 2027** through consistent daily 
 
 ## 📊 Progress Tracker
 
-| Checkpoint | LC Target | CF Target | Contests Target | LC Actual | CF Actual | Contests Actual |
-|---|---|---|---|---|---|---|
-| 12 Jan 2027 | 25 | 0 | 0 | – | – | – |
-| 9 Feb 2027 | 60 | 35 | 1 | – | – | – |
-| 10 Mar 2027 | 95 | 80 | 5 | – | – | – |
-| 5 Apr 2027 | 125 | 130 | 9 | – | – | – |
-| 9 May 2027 | 165 | 185 | 14 | – | – | – |
-| 30 Jun 2027 | 220 | 280 | 25 | – | – | – |
+| Checkpoint  | LC Target | CF Target | Contests Target | LC Actual | CF Actual | Contests Actual |
+| ----------- | --------- | --------- | --------------- | --------- | --------- | --------------- |
+| 12 Jan 2027 | 25        | 0         | 0               | –         | –         | –               |
+| 9 Feb 2027  | 60        | 35        | 1               | –         | –         | –               |
+| 10 Mar 2027 | 95        | 80        | 5               | –         | –         | –               |
+| 5 Apr 2027  | 125       | 130       | 9               | –         | –         | –               |
+| 9 May 2027  | 165       | 185       | 14              | –         | –         | –               |
+| 30 Jun 2027 | 220       | 280       | 25              | –         | –         | –               |
 
 ## ✅ Topic Checklist
 
@@ -62,7 +62,6 @@ cp-journey/
 └── notes/                   # Mistakes & learnings
 ```
 
-<<<<<<< HEAD
 ## 🔗 My Profiles
 
 - **LeetCode:** [add your link](https://leetcode.com/)
@@ -86,15 +85,12 @@ If I needed the editorial or a hint, I note it in the file (`// Solved with edit
 
 ## 📈 Journey Log
 
-| Date | What I did |
-|---|---|
+| Date        | What I did                            |
+| ----------- | ------------------------------------- |
 | 17 Dec 2026 | Day 1: Course video 1 - first program |
 
 ---
+
 =======
 
-
-
->>>>>>> d60fa94dde378c9d55e52287d2adcc7afa1843d1
-
-⭐ *Consistency beats intensity. See you at Pupil!*
+⭐ _Consistency beats intensity. See you at Pupil!_
